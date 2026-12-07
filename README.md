@@ -8,12 +8,3 @@ Pages:
 - `cart.html` — Shopping Cart / Saved Resources
 - `payment.html` — Payment / Registration form
 
-## Vercel
-1. Put this folder in a GitHub repository.
-2. Go to Vercel and import the repository.
-3. Framework preset: **Other**
-4. Build command: leave empty.
-5. Output directory: leave empty.
-6. Deploy.
-
-No backend or database is required for this demo.
